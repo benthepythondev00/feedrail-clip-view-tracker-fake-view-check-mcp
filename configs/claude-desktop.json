@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "feedrail-clip-view-tracker-fake-view-check-mcp": {
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/feedrail-clip-view-tracker-fake-view-check-mcp/mcp_server.py"
+      ]
+    }
+  }
+}
